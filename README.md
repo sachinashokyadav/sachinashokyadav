@@ -22,10 +22,10 @@ I specialize in **DevSecOps, cloud infrastructure, platform engineering, and del
 
 I work with cloud platforms, container orchestration, Infrastructure as Code, and automated security tooling to improve reliability, consistency, and operational efficiency.
 
-- ☁️ **Cloud:** AWS and Microsoft Azure
+- ☁️ **Cloud:** AWS and Azure
 - ⚙️ **Automation:** Terraform, Ansible, and Bash
-- 🚀 **CI/CD:** GitLab CI/CD, Jenkins, and GitHub Actions
-- ☸️ **Containers:** Docker, Kubernetes, Amazon EKS, and OpenShift
+- 🚀 **CI/CD:** GitLab CI/CD , Jenkins and Azure DevOps
+- ☸️ **Containers:** Docker, Kubernetes, Amazon EKS, Microsoft AKS and OpenShift
 - 🔐 **DevSecOps:** Code analysis, dependency scanning, and container security
 
 ## 🛠️ Technology Stack
